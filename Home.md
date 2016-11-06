@@ -1,15 +1,16 @@
-**Bienvenidos a la wiki del proyecto DGT de la empresa SystemColegas**
+###  Bienvenidos a la wiki del proyecto DGT de la empresa SystemColegas
 
 
 
-**Planificación:**
+
+1. Planificación:
 
 
-**Actas de Reuniones:**
+2. Actas de Reuniones:
 
 
-**Descripción de los casos de uso:**
+3. Descripción de los casos de uso:
 
-**Documentos de análisis:**
+4. Documentos de análisis:
 
-**Ficheros Visual Paradigm:**
+5. Ficheros Visual Paradigm:
