@@ -5,6 +5,9 @@
 
 1. Planificación:
 
+        Agenda de la planificación:
+                https://docs.google.com/spreadsheets/d/14Tt6Vg_Vh0QSpDy0brbKFALe338T-4MhSnybJ8XmlI4/edit?usp=sharing
+
 
 2. Actas de Reuniones:
 
